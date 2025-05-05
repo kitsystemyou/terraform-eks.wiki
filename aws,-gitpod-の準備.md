@@ -11,7 +11,9 @@ https://github.com/kitsystemyou/terraform-eks/commit/705ea8e8e7a54c88e227866e4c8
 
 ## その後の設定
 
-Gen by Claude3.7
+<details>
+
+<summary>Gen by Claude3.7</summary>
 
 ```sh
 #!/bin/bash
@@ -155,3 +157,5 @@ aws sso login --profile $CLI_PROFILE_NAME
 
 echo "セットアップが完了しました！"
 ```
+
+</details>
