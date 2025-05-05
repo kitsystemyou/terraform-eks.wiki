@@ -11,6 +11,12 @@ https://github.com/kitsystemyou/terraform-eks/commit/705ea8e8e7a54c88e227866e4c8
 
 ## その後の設定
 
+(前提条件)
+
+- AWS CLIのインストールと設定が完了していること
+- AWS Organizations が有効化されていること（マルチアカウント管理に必要）
+- 管理者権限があること
+
 <details>
 
 <summary>Gen by Claude3.7</summary>
@@ -159,3 +165,5 @@ echo "セットアップが完了しました！"
 ```
 
 </details>
+
+そもそもこの aws cli を実行するために aws configure が必要
