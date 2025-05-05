@@ -13,7 +13,7 @@ https://github.com/kitsystemyou/terraform-eks/commit/705ea8e8e7a54c88e227866e4c8
 
 Gen by Claude3.7
 
-```
+```sh
 #!/bin/bash
 # IAM Identity Center の設定と AWS SSO 認証を CLI で行うスクリプト
 # 注意: このスクリプトは全体の流れを説明するもので、すべてを自動化するものではありません
