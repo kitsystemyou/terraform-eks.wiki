@@ -17,3 +17,6 @@ https://github.com/kitsystemyou/terraform-eks/commit/705ea8e8e7a54c88e227866e4c8
 1. 警告を確認し、「アクセスキーを作成」をクリック
 1. 「アクセスキーID」と「シークレットアクセスキー」を安全に保存（この画面を閉じると二度とシークレットキーは表示されません）
 
+設定できたか確認
+
+`aws sts get-caller-identity`
